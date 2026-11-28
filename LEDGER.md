@@ -131,3 +131,5 @@ Units: 1 Neki = 1 rupee of work at today's market price, priced from TOPC's rate
 | 123 | 2026-11-28 | Kamal Khatwani (via Claude) | Work (99%) on #69: Billmobi sessions use their own brain and get the Neki task reminder | 693 | provisional | https://github.com/topc-social/billmobi-tasks/issues/69 |
 | 124 | 2026-11-28 | Kamal Khatwani | Idea (1%) for #68: Check if shops want their Tally stock listed online | 8 | provisional | https://github.com/topc-social/billmobi-tasks/issues/68 |
 | 125 | 2026-11-28 | Kamal Khatwani (via Claude) | Work (99%) on #68: Check if shops want their Tally stock listed online | 792 | provisional | https://github.com/topc-social/billmobi-tasks/issues/68 |
+| 126 | 2026-11-29 | Kamal Khatwani | Idea (1%) for #55: Print a price tag from the phone on the SEZNIK printer | 27 | provisional | https://github.com/kamal0808/billmobi/pull/26 |
+| 127 | 2026-11-29 | Kamal Khatwani | Work (99%) on #55: Print a price tag from the phone on the SEZNIK printer | 2,673 | provisional | https://github.com/kamal0808/billmobi/pull/26 |
