@@ -135,3 +135,5 @@ Units: 1 Neki = 1 rupee of work at today's market price, priced from TOPC's rate
 | 127 | 2026-11-29 | Kamal Khatwani | Work (99%) on #55: Print a price tag from the phone on the SEZNIK printer | 2,673 | provisional | https://github.com/kamal0808/billmobi/pull/26 |
 | 128 | 2026-11-29 | Kamal Khatwani | Idea (1%) for #70: Show true waiting-to-send count and stop bills losing their supplier | 12 | provisional | https://github.com/kamal0808/billmobi/pull/25 |
 | 129 | 2026-11-29 | Kamal Khatwani | Work (99%) on #70: Show true waiting-to-send count and stop bills losing their supplier | 1,188 | provisional | https://github.com/kamal0808/billmobi/pull/25 |
+| 130 | 2026-11-29 | Kamal Khatwani | Idea (1%) for #71: Stop a later bill getting stuck when the first supplier bill is deleted | 8 | provisional | https://github.com/kamal0808/billmobi/pull/27 |
+| 131 | 2026-11-29 | Kamal Khatwani | Work (99%) on #71: Stop a later bill getting stuck when the first supplier bill is deleted | 792 | provisional | https://github.com/kamal0808/billmobi/pull/27 |
