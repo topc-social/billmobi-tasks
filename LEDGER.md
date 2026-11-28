@@ -125,3 +125,5 @@ Units: 1 Neki = 1 rupee of work at today's market price, priced from TOPC's rate
 | 117 | 2026-11-28 | Kamal Khatwani (via Claude) | Work (99%) on #64: Find out if India needs a way to search nearby shops' stock | 8,910 | provisional | https://github.com/topc-social/billmobi-tasks/issues/64 |
 | 118 | 2026-11-28 | Kamal Khatwani | Idea (1%) for #58: Find Reddit threads from people who want something like Billmobi | 27 | provisional | https://github.com/topc-social/billmobi-tasks/issues/58 |
 | 119 | 2026-11-28 | Kamal Khatwani (via Claude) | Work (99%) on #58: Find Reddit threads from people who want something like Billmobi | 2,673 | provisional | https://github.com/topc-social/billmobi-tasks/issues/58 |
+| 120 | 2026-11-28 | Kamal Khatwani | Idea (1%) for #62: Find what merchants hate about their billing app, from reviews | 90 | provisional | https://github.com/topc-social/billmobi-tasks/issues/62 |
+| 121 | 2026-11-28 | Kamal Khatwani (via Claude) | Work (99%) on #62: Find what merchants hate about their billing app, from reviews | 8,910 | provisional | https://github.com/topc-social/billmobi-tasks/issues/62 |
