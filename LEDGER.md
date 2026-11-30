@@ -139,3 +139,5 @@ Units: 1 Neki = 1 rupee of work at today's market price, priced from TOPC's rate
 | 131 | 2026-11-29 | Kamal Khatwani | Work (99%) on #71: Stop a later bill getting stuck when the first supplier bill is deleted | 792 | provisional | https://github.com/kamal0808/billmobi/pull/27 |
 | 132 | 2026-11-30 | Kamal Khatwani | Idea (1%) for #74: Map how US shops run each daily job, next to India and Billmobi | 90 | provisional | https://github.com/topc-social/billmobi-tasks/issues/74 |
 | 133 | 2026-11-30 | Kamal Khatwani (via Claude) | Work (99%) on #74: Map how US shops run each daily job, next to India and Billmobi | 8,910 | provisional | https://github.com/topc-social/billmobi-tasks/issues/74 |
+| 134 | 2026-11-30 | Kamal Khatwani | Idea (1%) for #73: Write down every job Papa's shop does in the Billmobi app | 40 | provisional | https://github.com/topc-social/billmobi-tasks/issues/73 |
+| 135 | 2026-11-30 | Kamal Khatwani (via Claude) | Work (99%) on #73: Write down every job Papa's shop does in the Billmobi app | 3,960 | provisional | https://github.com/topc-social/billmobi-tasks/issues/73 |
