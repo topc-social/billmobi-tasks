@@ -143,3 +143,5 @@ Units: 1 Neki = 1 rupee of work at today's market price, priced from TOPC's rate
 | 135 | 2026-11-30 | Kamal Khatwani (via Claude) | Work (99%) on #73: Write down every job Papa's shop does in the Billmobi app | 3,960 | provisional | https://github.com/topc-social/billmobi-tasks/issues/73 |
 | 136 | 2026-12-01 | Kamal Khatwani | Idea (1%) for #75: Draw Papa's shop workflows as diagrams on a Miro board | 60 | provisional | https://github.com/topc-social/billmobi-tasks/issues/75 |
 | 137 | 2026-12-01 | Kamal Khatwani (via Claude) | Work (99%) on #75: Draw Papa's shop workflows as diagrams on a Miro board | 5,940 | provisional | https://github.com/topc-social/billmobi-tasks/issues/75 |
+| 138 | 2026-12-02 | Kamal Khatwani | Idea (1%) for #86: Opening stock: say what is missing when Add is greyed out | 8 | provisional | https://github.com/kamal0808/billmobi/pull/32 |
+| 139 | 2026-12-02 | Kamal Khatwani | Work (99%) on #86: Opening stock: say what is missing when Add is greyed out | 792 | provisional | https://github.com/kamal0808/billmobi/pull/32 |
