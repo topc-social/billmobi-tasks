@@ -147,3 +147,5 @@ Units: 1 Neki = 1 rupee of work at today's market price, priced from TOPC's rate
 | 139 | 2026-12-02 | Kamal Khatwani | Work (99%) on #86: Opening stock: say what is missing when Add is greyed out | 792 | provisional | https://github.com/kamal0808/billmobi/pull/32 |
 | 140 | 2026-12-02 | Kamal Khatwani | Idea (1%) for #87: Opening stock: keep a half-typed piece when Papa leaves the screen | 8 | provisional | https://github.com/kamal0808/billmobi/pull/33 |
 | 141 | 2026-12-02 | Kamal Khatwani | Work (99%) on #87: Opening stock: keep a half-typed piece when Papa leaves the screen | 792 | provisional | https://github.com/kamal0808/billmobi/pull/33 |
+| 142 | 2026-12-02 | Kamal Khatwani | Idea (1%) for #91: Give Billmobi a product skill that answers product questions from Papa's evidence | 18 | provisional | https://github.com/kamal0808/billmobi/pull/35 |
+| 143 | 2026-12-02 | Kamal Khatwani | Work (99%) on #91: Give Billmobi a product skill that answers product questions from Papa's evidence | 1,782 | provisional | https://github.com/kamal0808/billmobi/pull/35 |
