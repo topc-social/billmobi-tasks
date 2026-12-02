@@ -155,3 +155,5 @@ Units: 1 Neki = 1 rupee of work at today's market price, priced from TOPC's rate
 | 147 | 2026-12-02 | Kamal Khatwani | Work (99%) on #93: Pick several colours on one supplier bill line, in the Staging app | 2,673 | provisional | https://github.com/kamal0808/billmobi/pull/36 |
 | 148 | 2026-12-02 | Kamal Khatwani | Idea (1%) for #94: Make a greyed button's reason readable, and red with a shake when it is a mistake | 8 | provisional | https://github.com/kamal0808/billmobi/pull/37 |
 | 149 | 2026-12-02 | Kamal Khatwani | Work (99%) on #94: Make a greyed button's reason readable, and red with a shake when it is a mistake | 792 | provisional | https://github.com/kamal0808/billmobi/pull/37 |
+| 150 | 2026-12-02 | Kamal Khatwani | Idea (1%) for #76: Mock how Papa cancels, returns or fixes a sale | 40 | provisional | https://github.com/kamal0808/billmobi/pull/29 |
+| 151 | 2026-12-02 | Kamal Khatwani | Work (99%) on #76: Mock how Papa cancels, returns or fixes a sale | 3,960 | provisional | https://github.com/kamal0808/billmobi/pull/29 |
