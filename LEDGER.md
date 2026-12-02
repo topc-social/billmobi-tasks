@@ -187,3 +187,5 @@ Units: 1 Neki = 1 rupee of work at today's market price, priced from TOPC's rate
 | 179 | 2026-12-02 | Kamal Khatwani | Work (99%) on #88: Daily shop check: stop missing a stall when a photo is taken mid-entry | 792 | provisional | https://github.com/kamal0808/billmobi/pull/34 |
 | 180 | 2026-12-02 | Kamal Khatwani | Idea (1%) for #102: Make Tailoring real in Papa's app: jobs, advance, due list | 135 | provisional | https://github.com/kamal0808/billmobi/pull/46 |
 | 181 | 2026-12-02 | Kamal Khatwani | Work (99%) on #102: Make Tailoring real in Papa's app: jobs, advance, due list | 13,365 | provisional | https://github.com/kamal0808/billmobi/pull/46 |
+| 182 | 2026-12-02 | Kamal Khatwani | Idea (1%) for #104: Pick a customer from the phone's contacts, and save new ones there | 27 | provisional | https://github.com/kamal0808/billmobi/pull/47 |
+| 183 | 2026-12-02 | Kamal Khatwani | Work (99%) on #104: Pick a customer from the phone's contacts, and save new ones there | 2,673 | provisional | https://github.com/kamal0808/billmobi/pull/47 |
