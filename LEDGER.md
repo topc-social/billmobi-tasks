@@ -161,3 +161,5 @@ Units: 1 Neki = 1 rupee of work at today's market price, priced from TOPC's rate
 | 153 | 2026-12-02 | Kamal Khatwani | Work (99%) on #100: Turn on edit, delete and the new menu in Papa's app | 2,673 | provisional | https://github.com/kamal0808/billmobi/pull/44 |
 | 154 | 2026-12-02 | Kamal Khatwani | Idea (1%) for #77: Mock how Papa opens, fixes or deletes a saved supplier bill | 60 | provisional | https://github.com/kamal0808/billmobi/pull/29 |
 | 155 | 2026-12-02 | Kamal Khatwani | Work (99%) on #77: Mock how Papa opens, fixes or deletes a saved supplier bill | 5,940 | provisional | https://github.com/kamal0808/billmobi/pull/29 |
+| 156 | 2026-12-02 | Kamal Khatwani | Idea (1%) for #78: Mock how Papa fixes customers, suppliers and payments | 40 | provisional | https://github.com/kamal0808/billmobi/pull/29 |
+| 157 | 2026-12-02 | Kamal Khatwani | Work (99%) on #78: Mock how Papa fixes customers, suppliers and payments | 3,960 | provisional | https://github.com/kamal0808/billmobi/pull/29 |
