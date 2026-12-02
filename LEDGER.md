@@ -193,3 +193,5 @@ Units: 1 Neki = 1 rupee of work at today's market price, priced from TOPC's rate
 | 185 | 2026-12-02 | Kamal Khatwani (via Claude) | Work (99%) on #72: Fit the price tag onto the 50 × 30 mm sticker roll | 792 | provisional | https://github.com/kamal0808/billmobi/pull/53 |
 | 186 | 2026-12-02 | Kamal Khatwani | Idea (1%) for #101: Mock the label page: tap a sticker, drag and line up its parts | 18 | provisional | https://github.com/kamal0808/billmobi/pull/53 |
 | 187 | 2026-12-02 | Kamal Khatwani | Work (99%) on #101: Mock the label page: tap a sticker, drag and line up its parts | 1,782 | provisional | https://github.com/kamal0808/billmobi/pull/53 |
+| 188 | 2026-12-02 | Kamal Khatwani | Idea (1%) for #103: Pick a font and size for each part of the sticker, and print it | 27 | provisional | https://github.com/kamal0808/billmobi/pull/53 |
+| 189 | 2026-12-02 | Kamal Khatwani | Work (99%) on #103: Pick a font and size for each part of the sticker, and print it | 2,673 | provisional | https://github.com/kamal0808/billmobi/pull/53 |
