@@ -183,3 +183,5 @@ Units: 1 Neki = 1 rupee of work at today's market price, priced from TOPC's rate
 | 175 | 2026-12-02 | Kamal Khatwani (via Claude) | Work (99%) on #98: Let Papa really correct stock counts, price, details and photos | 3,960 | provisional | https://github.com/kamal0808/billmobi/pull/41 |
 | 176 | 2026-12-02 | Kamal Khatwani | Idea (1%) for #99: Let Papa really edit and delete a shop expense | 18 | provisional | https://github.com/topc-social/billmobi-tasks/issues/99 |
 | 177 | 2026-12-02 | Kamal Khatwani (via Claude) | Work (99%) on #99: Let Papa really edit and delete a shop expense | 1,782 | provisional | https://github.com/kamal0808/billmobi/pull/39 |
+| 178 | 2026-12-02 | Kamal Khatwani | Idea (1%) for #88: Daily shop check: stop missing a stall when a photo is taken mid-entry | 8 | provisional | https://github.com/kamal0808/billmobi/pull/34 |
+| 179 | 2026-12-02 | Kamal Khatwani | Work (99%) on #88: Daily shop check: stop missing a stall when a photo is taken mid-entry | 792 | provisional | https://github.com/kamal0808/billmobi/pull/34 |
