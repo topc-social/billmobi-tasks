@@ -197,3 +197,5 @@ Units: 1 Neki = 1 rupee of work at today's market price, priced from TOPC's rate
 | 189 | 2026-12-02 | Kamal Khatwani | Work (99%) on #103: Pick a font and size for each part of the sticker, and print it | 2,673 | provisional | https://github.com/kamal0808/billmobi/pull/53 |
 | 190 | 2026-12-05 | Kamal Khatwani | Idea (1%) for #108: Print every price tag of a bill with one tap | 12 | provisional | https://github.com/kamal0808/billmobi/pull/57 |
 | 191 | 2026-12-05 | Kamal Khatwani | Work (99%) on #108: Print every price tag of a bill with one tap | 1,188 | provisional | https://github.com/kamal0808/billmobi/pull/57 |
+| 192 | 2026-12-09 | Kamal Khatwani | Idea (1%) for #109: Tailoring is one simple screen again, with the measurements form | 40 | provisional | https://github.com/kamal0808/billmobi/pull/59 |
+| 193 | 2026-12-09 | Kamal Khatwani | Work (99%) on #109: Tailoring is one simple screen again, with the measurements form | 3,960 | provisional | https://github.com/kamal0808/billmobi/pull/59 |
