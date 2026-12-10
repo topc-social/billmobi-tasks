@@ -207,3 +207,5 @@ Units: 1 Neki = 1 rupee of work at today's market price, priced from TOPC's rate
 | 199 | 2026-12-10 | Kamal Khatwani | Work (99%) on #115: Keep the label layout saved on the phone and the server | 1,782 | provisional | https://github.com/kamal0808/billmobi/pull/67 |
 | 200 | 2026-12-10 | Virbhan Khatwani | Idea (1%) for #29: Send the customer a receipt link on WhatsApp | 27 | provisional | https://github.com/kamal0808/billmobi/pull/67 |
 | 201 | 2026-12-10 | Kamal Khatwani | Work (99%) on #29: Send the customer a receipt link on WhatsApp | 2,673 | provisional | https://github.com/kamal0808/billmobi/pull/67 |
+| 202 | 2026-12-11 | Kamal Khatwani | Idea (1%) for #120: Papa's tailoring asks: own job numbers, fabric photo, Part ready, Hindi/English slip, alteration on Sell | 40 | provisional | https://github.com/topc-social/billmobi-tasks/issues/120 |
+| 203 | 2026-12-11 | Kamal Khatwani (via Claude) | Work (99%) on #120: Papa's tailoring asks: own job numbers, fabric photo, Part ready, Hindi/English slip, alteration on Sell | 3,960 | provisional | https://github.com/kamal0808/billmobi/pull/68 |
