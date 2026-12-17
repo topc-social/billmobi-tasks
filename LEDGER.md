@@ -241,3 +241,5 @@ Units: 1 Neki = 1 rupee of work at today's market price, priced from TOPC's rate
 | 233 | 2026-12-18 | Kamal Khatwani (via Claude) | Work (99%) on #107: Tailoring as its own module: walk-in to delivery and payment | 19,800 | provisional | https://github.com/topc-social/billmobi-tasks/issues/107 |
 | 234 | 2026-12-18 | Virbhan Khatwani | Idea (1%) for #32: Day view: sale, profit and expenses, and add an expense | 60 | provisional | https://github.com/topc-social/billmobi-tasks/issues/32 |
 | 235 | 2026-12-18 | Kamal Khatwani (via Claude) | Work (99%) on #32: Day view: sale, profit and expenses, and add an expense | 5,940 | provisional | https://github.com/topc-social/billmobi-tasks/issues/32 |
+| 236 | 2026-12-18 | Kamal Khatwani | Idea (1%) for #105: New tailoring job as a few big taps, no form | 60 | provisional | https://github.com/topc-social/billmobi-tasks/issues/105 |
+| 237 | 2026-12-18 | Kamal Khatwani (via Claude) | Work (99%) on #105: New tailoring job as a few big taps, no form | 5,940 | provisional | https://github.com/topc-social/billmobi-tasks/issues/105 |
