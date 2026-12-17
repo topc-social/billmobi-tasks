@@ -227,3 +227,5 @@ Units: 1 Neki = 1 rupee of work at today's market price, priced from TOPC's rate
 | 219 | 2026-12-17 | Kamal Khatwani (via Claude) | Work (99%) on #127: Rank what tailoring in Billmobi still misses, from the shop's own data | 1,782 | provisional | https://github.com/topc-social/billmobi-tasks/issues/127 |
 | 220 | 2026-12-18 | Kamal Khatwani | Idea (1%) for #132: Papa's app gets every finished piece; one list of what's still unbuilt | 27 | provisional | https://github.com/topc-social/billmobi-tasks/issues/132 |
 | 221 | 2026-12-18 | Kamal Khatwani (via Claude) | Work (99%) on #132: Papa's app gets every finished piece; one list of what's still unbuilt | 2,673 | provisional | https://github.com/topc-social/billmobi-tasks/issues/132 |
+| 222 | 2026-12-18 | Kamal Khatwani | Idea (1%) for #121: Build UPI QR, payment check and advance on overpay in Papa's app | 108 | provisional | https://github.com/topc-social/billmobi-tasks/issues/121 |
+| 223 | 2026-12-18 | Kamal Khatwani (via Claude) | Work (99%) on #121: Build UPI QR, payment check and advance on overpay in Papa's app | 10,692 | provisional | https://github.com/topc-social/billmobi-tasks/issues/121 |
