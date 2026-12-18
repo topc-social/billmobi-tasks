@@ -259,3 +259,5 @@ Units: 1 Neki = 1 rupee of work at today's market price, priced from TOPC's rate
 | 251 | 2026-12-18 | Kamal Khatwani | Work (99%) on #137: Discount on tailoring jobs and tailor bills, like Vyapar's column | 3,960 | provisional | https://github.com/kamal0808/billmobi/pull/88 |
 | 252 | 2026-12-19 | Kamal Khatwani | Idea (1%) for #140: Papa can save a tailor bill line that matches no open job | 8 | provisional | https://github.com/kamal0808/billmobi/pull/89 |
 | 253 | 2026-12-19 | Kamal Khatwani | Work (99%) on #140: Papa can save a tailor bill line that matches no open job | 792 | provisional | https://github.com/kamal0808/billmobi/pull/89 |
+| 254 | 2026-12-19 | Kamal Khatwani | Idea (1%) for #142: Papa can keep several UPI accounts and pick one per sale | 27 | provisional | https://github.com/kamal0808/billmobi/pull/91 |
+| 255 | 2026-12-19 | Kamal Khatwani | Work (99%) on #142: Papa can keep several UPI accounts and pick one per sale | 2,673 | provisional | https://github.com/kamal0808/billmobi/pull/91 |
