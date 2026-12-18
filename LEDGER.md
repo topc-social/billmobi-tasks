@@ -253,3 +253,5 @@ Units: 1 Neki = 1 rupee of work at today's market price, priced from TOPC's rate
 | 245 | 2026-12-18 | Kamal Khatwani | Work (99%) on #128: Buy: cut a photo, one photo for the whole line, delete and retake, style by product | 3,960 | provisional | https://github.com/kamal0808/billmobi/pull/81 |
 | 246 | 2026-12-18 | Kamal Khatwani | Idea (1%) for #124: Get Papa's last 3 months of handwritten sales into Billmobi | 90 | provisional | https://github.com/kamal0808/billmobi/pull/83 |
 | 247 | 2026-12-18 | Kamal Khatwani | Work (99%) on #124: Get Papa's last 3 months of handwritten sales into Billmobi | 8,910 | provisional | https://github.com/kamal0808/billmobi/pull/83 |
+| 248 | 2026-12-18 | Kamal Khatwani | Idea (1%) for #135: Every save in Papa's app shows a tick card that says what saved and where | 27 | provisional | https://github.com/kamal0808/billmobi/pull/84 |
+| 249 | 2026-12-18 | Kamal Khatwani | Work (99%) on #135: Every save in Papa's app shows a tick card that says what saved and where | 2,673 | provisional | https://github.com/kamal0808/billmobi/pull/84 |
