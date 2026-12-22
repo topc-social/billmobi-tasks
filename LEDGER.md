@@ -275,3 +275,5 @@ Units: 1 Neki = 1 rupee of work at today's market price, priced from TOPC's rate
 | 267 | 2026-12-22 | Kamal Khatwani | Work (99%) on #160: New tailoring job asks for the price of work he types in himself | 792 | provisional | https://github.com/kamal0808/billmobi/pull/97 |
 | 268 | 2026-12-22 | Kamal Khatwani | Idea (1%) for #162: Edit list in New tailoring job saves instead of being refused | 8 | provisional | https://github.com/kamal0808/billmobi/pull/97 |
 | 269 | 2026-12-22 | Kamal Khatwani | Work (99%) on #162: Edit list in New tailoring job saves instead of being refused | 792 | provisional | https://github.com/kamal0808/billmobi/pull/97 |
+| 270 | 2026-12-22 | Kamal Khatwani | Idea (1%) for #152: Charge: open the customer form instead of a greyed button; Cart Charge waits for Apply | 12 | provisional | https://github.com/kamal0808/billmobi/pull/94 |
+| 271 | 2026-12-22 | Kamal Khatwani | Work (99%) on #152: Charge: open the customer form instead of a greyed button; Cart Charge waits for Apply | 1,188 | provisional | https://github.com/kamal0808/billmobi/pull/94 |
