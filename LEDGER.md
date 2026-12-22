@@ -293,3 +293,5 @@ Units: 1 Neki = 1 rupee of work at today's market price, priced from TOPC's rate
 | 285 | 2026-12-22 | Kamal Khatwani | Work (99%) on #154: Papa WhatsApp 21 Dec 17:44: In bill number 7700 of Rajeshwari Kurthi house dated... | 1,782 | provisional | https://github.com/kamal0808/billmobi/pull/101 |
 | 286 | 2026-12-22 | Kamal Khatwani | Idea (1%) for #168: The shop phone updates only when the owner taps, and can go back | 27 | provisional | https://github.com/kamal0808/billmobi/pull/104 |
 | 287 | 2026-12-22 | Kamal Khatwani | Work (99%) on #168: The shop phone updates only when the owner taps, and can go back | 2,673 | provisional | https://github.com/kamal0808/billmobi/pull/104 |
+| 288 | 2026-12-23 | Kamal Khatwani | Idea (1%) for #170: A price he types himself is charged at the till, even above cost + 40% | 8 | provisional | https://github.com/kamal0808/billmobi/pull/105 |
+| 289 | 2026-12-23 | Kamal Khatwani | Work (99%) on #170: A price he types himself is charged at the till, even above cost + 40% | 792 | provisional | https://github.com/kamal0808/billmobi/pull/105 |
