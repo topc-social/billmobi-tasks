@@ -287,3 +287,5 @@ Units: 1 Neki = 1 rupee of work at today's market price, priced from TOPC's rate
 | 279 | 2026-12-22 | Kamal Khatwani | Work (99%) on #163: Buy warns at once when this supplier's bill number is already saved | 792 | provisional | https://github.com/kamal0808/billmobi/pull/99 |
 | 280 | 2026-12-22 | Kamal Khatwani | Idea (1%) for #166: Papa WhatsApp 22 Dec 19:49: After complete bill making, we had put the amount to be... | 8 | provisional | https://github.com/kamal0808/billmobi/pull/103 |
 | 281 | 2026-12-22 | Kamal Khatwani | Work (99%) on #166: Papa WhatsApp 22 Dec 19:49: After complete bill making, we had put the amount to be... | 792 | provisional | https://github.com/kamal0808/billmobi/pull/103 |
+| 282 | 2026-12-22 | Kamal Khatwani | Idea (1%) for #153: Saved supplier bill: change its tags, with the supplier's own letters | 18 | provisional | https://github.com/kamal0808/billmobi/pull/100 |
+| 283 | 2026-12-22 | Kamal Khatwani | Work (99%) on #153: Saved supplier bill: change its tags, with the supplier's own letters | 1,782 | provisional | https://github.com/kamal0808/billmobi/pull/100 |
