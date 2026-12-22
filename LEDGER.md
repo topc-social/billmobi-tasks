@@ -265,3 +265,5 @@ Units: 1 Neki = 1 rupee of work at today's market price, priced from TOPC's rate
 | 257 | 2026-12-20 | Kamal Khatwani (via Claude) | Work (99%) on #144: Plan how Billmobi gets 4 more shops using it daily by 31 January | 3,960 | provisional | https://github.com/kamal0808/billmobi/pull/93 |
 | 258 | 2026-12-22 | Kamal Khatwani | Idea (1%) for #158: Buy: two colours on one line no longer end in "Too many sizes picked" | 8 | provisional | https://github.com/kamal0808/billmobi/pull/96 |
 | 259 | 2026-12-22 | Kamal Khatwani | Work (99%) on #158: Buy: two colours on one line no longer end in "Too many sizes picked" | 792 | provisional | https://github.com/kamal0808/billmobi/pull/96 |
+| 260 | 2026-12-22 | Kamal Khatwani | Idea (1%) for #150: Buy: a bill photo keeps the supplier's full name | 8 | provisional | https://github.com/kamal0808/billmobi/pull/96 |
+| 261 | 2026-12-22 | Kamal Khatwani | Work (99%) on #150: Buy: a bill photo keeps the supplier's full name | 792 | provisional | https://github.com/kamal0808/billmobi/pull/96 |
