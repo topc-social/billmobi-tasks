@@ -5,6 +5,27 @@ Billmobi's public project repo: tasks and the Neki ledger for Billmobi, digital 
 - [Issues](https://github.com/topc-social/billmobi-tasks/issues): open tasks. Each issue is one task, and its `neki:N` label is the Neki it earns (1 Neki = 1 rupee of work at market price).
 - [`LEDGER.md`](LEDGER.md): who has earned what. Your share of Billmobi = your Neki / all Neki there.
 
+## Where things stand
+
+Every open issue carries exactly one status label. Change it in the same turn the work changes, with a one-line comment saying why; GitHub keeps the dates.
+
+| Label | Meaning |
+|---|---|
+| `status:new` | Filed, nobody has looked yet |
+| `status:ready` | Clear enough to start |
+| `status:building` | Someone is on it; the comment says who |
+| `status:needs-kamal` | Stopped until Kamal decides, tests or says yes |
+| `status:waiting-papa` | Stopped until Papa answers or does something |
+| `status:shipped` | Live on Papa's phone, watching that it holds |
+| `status:handed-in` | Done, waiting for Kamal to accept and close |
+
+`blocker` means it stopped Papa from finishing an entry. `papa-ask` means it came from Papa. Search before opening an issue, and link related ones. This repo is public: no names, phone numbers, prices or shop data.
+
+- [Waiting on Kamal](https://github.com/topc-social/billmobi-tasks/issues?q=is%3Aopen+label%3Astatus%3Aneeds-kamal)
+- [Blocking Papa](https://github.com/topc-social/billmobi-tasks/issues?q=is%3Aopen+label%3Ablocker)
+- [Being built](https://github.com/topc-social/billmobi-tasks/issues?q=is%3Aopen+label%3Astatus%3Abuilding)
+- [Milestones](https://github.com/topc-social/billmobi-tasks/milestones)
+
 ## How it works
 
 1. Pick any open issue. Anyone can hand in, and the best hand-in wins.
