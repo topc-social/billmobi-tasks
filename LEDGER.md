@@ -281,3 +281,5 @@ Units: 1 Neki = 1 rupee of work at today's market price, priced from TOPC's rate
 | 273 | 2026-12-22 | Kamal Khatwani | Work (99%) on #157: Sell finds a tailoring job when its number is scanned or typed | 792 | provisional | https://github.com/kamal0808/billmobi/pull/95 |
 | 274 | 2026-12-22 | Kamal Khatwani | Idea (1%) for #167: Approved changes go live within minutes of merging, not at 9 pm | 8 | provisional | https://github.com/kamal0808/billmobi/pull/102 |
 | 275 | 2026-12-22 | Kamal Khatwani | Work (99%) on #167: Approved changes go live within minutes of merging, not at 9 pm | 792 | provisional | https://github.com/kamal0808/billmobi/pull/102 |
+| 276 | 2026-12-22 | Kamal Khatwani | Idea (1%) for #156: Papa WhatsApp 21 Dec 17:45: sometimes we are deleting a line in a bill and we have... | 8 | provisional | https://github.com/kamal0808/billmobi/pull/98 |
+| 277 | 2026-12-22 | Kamal Khatwani | Work (99%) on #156: Papa WhatsApp 21 Dec 17:45: sometimes we are deleting a line in a bill and we have... | 792 | provisional | https://github.com/kamal0808/billmobi/pull/98 |
