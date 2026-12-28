@@ -67,7 +67,9 @@ jobs:
             const neki = Number((names.find((n) => /^neki:\d+$/.test(n)) || 'neki:0').slice(5));
             if (!neki) return say('Accepted: closed as completed by the owner. No `neki:N` label, so no ledger rows were added.');
 
-            const ideaName = ideaLine[2] || await nameOf(ideaLine[1] || KAMAL, false), workName = await nameOf(worker, true);
+            // The shop owner's asks reach this board through his WhatsApp group or through Kamal, never from his own login.
+            const fromPapa = /^Idea:\s*Papa\b|Made by the Papa watch/m.test(issue.body || '');
+            const ideaName = ideaLine[2] || (!ideaLine[1] && fromPapa ? 'Virbhan Khatwani' : await nameOf(ideaLine[1] || KAMAL, false)), workName = await nameOf(worker, true);
             const date = new Date().toLocaleDateString('en-CA', { timeZone: 'Asia/Kolkata' });
             const fmt = (n) => n.toLocaleString('en-IN');
             const title = issue.title.replace(/\|/g, '/');
