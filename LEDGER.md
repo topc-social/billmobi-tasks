@@ -143,35 +143,35 @@ Units: 1 Neki = 1 rupee of work at today's market price, priced from TOPC's rate
 | 135 | 2026-11-30 | Kamal Khatwani (via Claude) | Work (99%) on #73: Write down every job Papa's shop does in the Billmobi app | 3,960 | provisional | https://github.com/topc-social/billmobi-tasks/issues/73 |
 | 136 | 2026-12-01 | Kamal Khatwani | Idea (1%) for #75: Draw Papa's shop workflows as diagrams on a Miro board | 60 | provisional | https://github.com/topc-social/billmobi-tasks/issues/75 |
 | 137 | 2026-12-01 | Kamal Khatwani (via Claude) | Work (99%) on #75: Draw Papa's shop workflows as diagrams on a Miro board | 5,940 | provisional | https://github.com/topc-social/billmobi-tasks/issues/75 |
-| 138 | 2026-12-02 | Kamal Khatwani | Idea (1%) for #86: Opening stock: say what is missing when Add is greyed out | 8 | provisional | https://github.com/kamal0808/billmobi/pull/32 |
+| 138 | 2026-12-02 | Virbhan Khatwani | Idea (1%) for #86: Opening stock: say what is missing when Add is greyed out | 8 | provisional | https://github.com/kamal0808/billmobi/pull/32 |
 | 139 | 2026-12-02 | Kamal Khatwani | Work (99%) on #86: Opening stock: say what is missing when Add is greyed out | 792 | provisional | https://github.com/kamal0808/billmobi/pull/32 |
-| 140 | 2026-12-02 | Kamal Khatwani | Idea (1%) for #87: Opening stock: keep a half-typed piece when Papa leaves the screen | 8 | provisional | https://github.com/kamal0808/billmobi/pull/33 |
+| 140 | 2026-12-02 | Virbhan Khatwani | Idea (1%) for #87: Opening stock: keep a half-typed piece when Papa leaves the screen | 8 | provisional | https://github.com/kamal0808/billmobi/pull/33 |
 | 141 | 2026-12-02 | Kamal Khatwani | Work (99%) on #87: Opening stock: keep a half-typed piece when Papa leaves the screen | 792 | provisional | https://github.com/kamal0808/billmobi/pull/33 |
 | 142 | 2026-12-02 | Kamal Khatwani | Idea (1%) for #91: Give Billmobi a product skill that answers product questions from Papa's evidence | 18 | provisional | https://github.com/kamal0808/billmobi/pull/35 |
 | 143 | 2026-12-02 | Kamal Khatwani | Work (99%) on #91: Give Billmobi a product skill that answers product questions from Papa's evidence | 1,782 | provisional | https://github.com/kamal0808/billmobi/pull/35 |
 | 144 | 2026-12-02 | Kamal Khatwani | Idea (1%) for #95: Send merged fixes to Papa's phone by themselves every night | 12 | provisional | https://github.com/kamal0808/billmobi/pull/38 |
 | 145 | 2026-12-02 | Kamal Khatwani | Work (99%) on #95: Send merged fixes to Papa's phone by themselves every night | 1,188 | provisional | https://github.com/kamal0808/billmobi/pull/38 |
-| 146 | 2026-12-02 | Kamal Khatwani | Idea (1%) for #93: Pick several colours on one supplier bill line, in the Staging app | 27 | provisional | https://github.com/kamal0808/billmobi/pull/36 |
+| 146 | 2026-12-02 | Virbhan Khatwani | Idea (1%) for #93: Pick several colours on one supplier bill line, in the Staging app | 27 | provisional | https://github.com/kamal0808/billmobi/pull/36 |
 | 147 | 2026-12-02 | Kamal Khatwani | Work (99%) on #93: Pick several colours on one supplier bill line, in the Staging app | 2,673 | provisional | https://github.com/kamal0808/billmobi/pull/36 |
 | 148 | 2026-12-02 | Kamal Khatwani | Idea (1%) for #94: Make a greyed button's reason readable, and red with a shake when it is a mistake | 8 | provisional | https://github.com/kamal0808/billmobi/pull/37 |
 | 149 | 2026-12-02 | Kamal Khatwani | Work (99%) on #94: Make a greyed button's reason readable, and red with a shake when it is a mistake | 792 | provisional | https://github.com/kamal0808/billmobi/pull/37 |
-| 150 | 2026-12-02 | Kamal Khatwani | Idea (1%) for #76: Mock how Papa cancels, returns or fixes a sale | 40 | provisional | https://github.com/kamal0808/billmobi/pull/29 |
+| 150 | 2026-12-02 | Virbhan Khatwani | Idea (1%) for #76: Mock how Papa cancels, returns or fixes a sale | 40 | provisional | https://github.com/kamal0808/billmobi/pull/29 |
 | 151 | 2026-12-02 | Kamal Khatwani | Work (99%) on #76: Mock how Papa cancels, returns or fixes a sale | 3,960 | provisional | https://github.com/kamal0808/billmobi/pull/29 |
 | 152 | 2026-12-02 | Kamal Khatwani | Idea (1%) for #100: Turn on edit, delete and the new menu in Papa's app | 27 | provisional | https://github.com/kamal0808/billmobi/pull/44 |
 | 153 | 2026-12-02 | Kamal Khatwani | Work (99%) on #100: Turn on edit, delete and the new menu in Papa's app | 2,673 | provisional | https://github.com/kamal0808/billmobi/pull/44 |
-| 154 | 2026-12-02 | Kamal Khatwani | Idea (1%) for #77: Mock how Papa opens, fixes or deletes a saved supplier bill | 60 | provisional | https://github.com/kamal0808/billmobi/pull/29 |
+| 154 | 2026-12-02 | Virbhan Khatwani | Idea (1%) for #77: Mock how Papa opens, fixes or deletes a saved supplier bill | 60 | provisional | https://github.com/kamal0808/billmobi/pull/29 |
 | 155 | 2026-12-02 | Kamal Khatwani | Work (99%) on #77: Mock how Papa opens, fixes or deletes a saved supplier bill | 5,940 | provisional | https://github.com/kamal0808/billmobi/pull/29 |
-| 156 | 2026-12-02 | Kamal Khatwani | Idea (1%) for #78: Mock how Papa fixes customers, suppliers and payments | 40 | provisional | https://github.com/kamal0808/billmobi/pull/29 |
+| 156 | 2026-12-02 | Virbhan Khatwani | Idea (1%) for #78: Mock how Papa fixes customers, suppliers and payments | 40 | provisional | https://github.com/kamal0808/billmobi/pull/29 |
 | 157 | 2026-12-02 | Kamal Khatwani | Work (99%) on #78: Mock how Papa fixes customers, suppliers and payments | 3,960 | provisional | https://github.com/kamal0808/billmobi/pull/29 |
-| 158 | 2026-12-02 | Kamal Khatwani | Idea (1%) for #79: Mock how Papa corrects stock count, price and photos | 27 | provisional | https://github.com/kamal0808/billmobi/pull/29 |
+| 158 | 2026-12-02 | Virbhan Khatwani | Idea (1%) for #79: Mock how Papa corrects stock count, price and photos | 27 | provisional | https://github.com/kamal0808/billmobi/pull/29 |
 | 159 | 2026-12-02 | Kamal Khatwani | Work (99%) on #79: Mock how Papa corrects stock count, price and photos | 2,673 | provisional | https://github.com/kamal0808/billmobi/pull/29 |
-| 160 | 2026-12-02 | Kamal Khatwani | Idea (1%) for #80: Mock how Papa fixes or deletes a shop expense | 27 | provisional | https://github.com/kamal0808/billmobi/pull/29 |
+| 160 | 2026-12-02 | Virbhan Khatwani | Idea (1%) for #80: Mock how Papa fixes or deletes a shop expense | 27 | provisional | https://github.com/kamal0808/billmobi/pull/29 |
 | 161 | 2026-12-02 | Kamal Khatwani | Work (99%) on #80: Mock how Papa fixes or deletes a shop expense | 2,673 | provisional | https://github.com/kamal0808/billmobi/pull/29 |
 | 162 | 2026-12-02 | Kamal Khatwani | Idea (1%) for #81: Make Billmobi's navigation, buttons and daily jobs easy to follow | 87 | provisional | https://github.com/topc-social/billmobi-tasks/issues/81 |
 | 163 | 2026-12-02 | Kamal Khatwani (via Claude) | Work (99%) on #81: Make Billmobi's navigation, buttons and daily jobs easy to follow | 8,613 | provisional | https://github.com/kamal0808/billmobi/pull/30 |
 | 164 | 2026-12-02 | Kamal Khatwani | Idea (1%) for #82: Build the simpler Billmobi navigation in the Staging app | 40 | provisional | https://github.com/topc-social/billmobi-tasks/issues/82 |
 | 165 | 2026-12-02 | Kamal Khatwani (via Claude) | Work (99%) on #82: Build the simpler Billmobi navigation in the Staging app | 3,960 | provisional | https://github.com/kamal0808/billmobi/pull/30 |
-| 166 | 2026-12-02 | Kamal Khatwani | Idea (1%) for #83: Let Papa really edit and delete a saved supplier bill or opening count | 40 | provisional | https://github.com/topc-social/billmobi-tasks/issues/83 |
+| 166 | 2026-12-02 | Virbhan Khatwani | Idea (1%) for #83: Let Papa really edit and delete a saved supplier bill or opening count | 40 | provisional | https://github.com/topc-social/billmobi-tasks/issues/83 |
 | 167 | 2026-12-02 | Kamal Khatwani (via Claude) | Work (99%) on #83: Let Papa really edit and delete a saved supplier bill or opening count | 3,960 | provisional | https://github.com/kamal0808/billmobi/pull/31 |
 | 168 | 2026-12-02 | Kamal Khatwani | Idea (1%) for #84: Get the waiting fixes (version 1.1.6) onto Papa's phone | 4 | provisional | https://github.com/topc-social/billmobi-tasks/issues/84 |
 | 169 | 2026-12-02 | Kamal Khatwani (via Claude) | Work (99%) on #84: Get the waiting fixes (version 1.1.6) onto Papa's phone | 346 | provisional | https://github.com/topc-social/billmobi-tasks/issues/84 |
@@ -185,35 +185,35 @@ Units: 1 Neki = 1 rupee of work at today's market price, priced from TOPC's rate
 | 177 | 2026-12-02 | Kamal Khatwani (via Claude) | Work (99%) on #99: Let Papa really edit and delete a shop expense | 1,782 | provisional | https://github.com/kamal0808/billmobi/pull/39 |
 | 178 | 2026-12-02 | Kamal Khatwani | Idea (1%) for #88: Daily shop check: stop missing a stall when a photo is taken mid-entry | 8 | provisional | https://github.com/kamal0808/billmobi/pull/34 |
 | 179 | 2026-12-02 | Kamal Khatwani | Work (99%) on #88: Daily shop check: stop missing a stall when a photo is taken mid-entry | 792 | provisional | https://github.com/kamal0808/billmobi/pull/34 |
-| 180 | 2026-12-02 | Kamal Khatwani | Idea (1%) for #102: Make Tailoring real in Papa's app: jobs, advance, due list | 135 | provisional | https://github.com/kamal0808/billmobi/pull/46 |
+| 180 | 2026-12-02 | Virbhan Khatwani | Idea (1%) for #102: Make Tailoring real in Papa's app: jobs, advance, due list | 135 | provisional | https://github.com/kamal0808/billmobi/pull/46 |
 | 181 | 2026-12-02 | Kamal Khatwani | Work (99%) on #102: Make Tailoring real in Papa's app: jobs, advance, due list | 13,365 | provisional | https://github.com/kamal0808/billmobi/pull/46 |
 | 182 | 2026-12-02 | Kamal Khatwani | Idea (1%) for #104: Pick a customer from the phone's contacts, and save new ones there | 27 | provisional | https://github.com/kamal0808/billmobi/pull/47 |
 | 183 | 2026-12-02 | Kamal Khatwani | Work (99%) on #104: Pick a customer from the phone's contacts, and save new ones there | 2,673 | provisional | https://github.com/kamal0808/billmobi/pull/47 |
 | 184 | 2026-12-02 | Kamal Khatwani | Idea (1%) for #72: Fit the price tag onto the 50 × 30 mm sticker roll | 8 | provisional | https://github.com/topc-social/billmobi-tasks/issues/72 |
 | 185 | 2026-12-02 | Kamal Khatwani (via Claude) | Work (99%) on #72: Fit the price tag onto the 50 × 30 mm sticker roll | 792 | provisional | https://github.com/kamal0808/billmobi/pull/53 |
-| 186 | 2026-12-02 | Kamal Khatwani | Idea (1%) for #101: Mock the label page: tap a sticker, drag and line up its parts | 18 | provisional | https://github.com/kamal0808/billmobi/pull/53 |
+| 186 | 2026-12-02 | Virbhan Khatwani | Idea (1%) for #101: Mock the label page: tap a sticker, drag and line up its parts | 18 | provisional | https://github.com/kamal0808/billmobi/pull/53 |
 | 187 | 2026-12-02 | Kamal Khatwani | Work (99%) on #101: Mock the label page: tap a sticker, drag and line up its parts | 1,782 | provisional | https://github.com/kamal0808/billmobi/pull/53 |
-| 188 | 2026-12-02 | Kamal Khatwani | Idea (1%) for #103: Pick a font and size for each part of the sticker, and print it | 27 | provisional | https://github.com/kamal0808/billmobi/pull/53 |
+| 188 | 2026-12-02 | Virbhan Khatwani | Idea (1%) for #103: Pick a font and size for each part of the sticker, and print it | 27 | provisional | https://github.com/kamal0808/billmobi/pull/53 |
 | 189 | 2026-12-02 | Kamal Khatwani | Work (99%) on #103: Pick a font and size for each part of the sticker, and print it | 2,673 | provisional | https://github.com/kamal0808/billmobi/pull/53 |
 | 190 | 2026-12-05 | Kamal Khatwani | Idea (1%) for #108: Print every price tag of a bill with one tap | 12 | provisional | https://github.com/kamal0808/billmobi/pull/57 |
 | 191 | 2026-12-05 | Kamal Khatwani | Work (99%) on #108: Print every price tag of a bill with one tap | 1,188 | provisional | https://github.com/kamal0808/billmobi/pull/57 |
 | 192 | 2026-12-09 | Kamal Khatwani | Idea (1%) for #109: Tailoring is one simple screen again, with the measurements form | 40 | provisional | https://github.com/kamal0808/billmobi/pull/59 |
 | 193 | 2026-12-09 | Kamal Khatwani | Work (99%) on #109: Tailoring is one simple screen again, with the measurements form | 3,960 | provisional | https://github.com/kamal0808/billmobi/pull/59 |
-| 194 | 2026-12-09 | Kamal Khatwani | Idea (1%) for #111: Edit or delete a tailoring job made by mistake | 27 | provisional | https://github.com/kamal0808/billmobi/pull/59 |
+| 194 | 2026-12-09 | Virbhan Khatwani | Idea (1%) for #111: Edit or delete a tailoring job made by mistake | 27 | provisional | https://github.com/kamal0808/billmobi/pull/59 |
 | 195 | 2026-12-09 | Kamal Khatwani | Work (99%) on #111: Edit or delete a tailoring job made by mistake | 2,673 | provisional | https://github.com/kamal0808/billmobi/pull/59 |
-| 196 | 2026-12-09 | Kamal Khatwani | Idea (1%) for #112: Papa can edit and remove the work items in New tailoring job | 27 | provisional | https://github.com/kamal0808/billmobi/pull/60 |
+| 196 | 2026-12-09 | Virbhan Khatwani | Idea (1%) for #112: Papa can edit and remove the work items in New tailoring job | 27 | provisional | https://github.com/kamal0808/billmobi/pull/60 |
 | 197 | 2026-12-09 | Kamal Khatwani | Work (99%) on #112: Papa can edit and remove the work items in New tailoring job | 2,673 | provisional | https://github.com/kamal0808/billmobi/pull/60 |
 | 198 | 2026-12-10 | Kamal Khatwani | Idea (1%) for #115: Keep the label layout saved on the phone and the server | 18 | provisional | https://github.com/kamal0808/billmobi/pull/67 |
 | 199 | 2026-12-10 | Kamal Khatwani | Work (99%) on #115: Keep the label layout saved on the phone and the server | 1,782 | provisional | https://github.com/kamal0808/billmobi/pull/67 |
 | 200 | 2026-12-10 | Virbhan Khatwani | Idea (1%) for #29: Send the customer a receipt link on WhatsApp | 27 | provisional | https://github.com/kamal0808/billmobi/pull/67 |
 | 201 | 2026-12-10 | Kamal Khatwani | Work (99%) on #29: Send the customer a receipt link on WhatsApp | 2,673 | provisional | https://github.com/kamal0808/billmobi/pull/67 |
-| 202 | 2026-12-11 | Kamal Khatwani | Idea (1%) for #120: Papa's tailoring asks: own job numbers, fabric photo, Part ready, Hindi/English slip, alteration on Sell | 40 | provisional | https://github.com/topc-social/billmobi-tasks/issues/120 |
+| 202 | 2026-12-11 | Virbhan Khatwani | Idea (1%) for #120: Papa's tailoring asks: own job numbers, fabric photo, Part ready, Hindi/English slip, alteration on Sell | 40 | provisional | https://github.com/topc-social/billmobi-tasks/issues/120 |
 | 203 | 2026-12-11 | Kamal Khatwani (via Claude) | Work (99%) on #120: Papa's tailoring asks: own job numbers, fabric photo, Part ready, Hindi/English slip, alteration on Sell | 3,960 | provisional | https://github.com/kamal0808/billmobi/pull/68 |
 | 204 | 2026-12-11 | Kamal Khatwani | Idea (1%) for #123: One Sell screen for stock and tailoring, paid in parts (cash, UPI, udhaar) | 135 | provisional | https://github.com/topc-social/billmobi-tasks/issues/123 |
 | 205 | 2026-12-11 | Kamal Khatwani (via Claude) | Work (99%) on #123: One Sell screen for stock and tailoring, paid in parts (cash, UPI, udhaar) | 13,365 | provisional | https://github.com/kamal0808/billmobi/pull/68 |
-| 206 | 2026-12-12 | Kamal Khatwani | Idea (1%) for #116: Papa's purchase bill: several colours on in production, a photo per colour, Fix lines instead of a refused Delete | 27 | provisional | https://github.com/kamal0808/billmobi/pull/64 |
+| 206 | 2026-12-12 | Virbhan Khatwani | Idea (1%) for #116: Papa's purchase bill: several colours on in production, a photo per colour, Fix lines instead of a refused Delete | 27 | provisional | https://github.com/kamal0808/billmobi/pull/64 |
 | 207 | 2026-12-12 | Kamal Khatwani | Work (99%) on #116: Papa's purchase bill: several colours on in production, a photo per colour, Fix lines instead of a refused Delete | 2,673 | provisional | https://github.com/kamal0808/billmobi/pull/64 |
-| 208 | 2026-12-12 | Kamal Khatwani | Idea (1%) for #118: Purchase bill as a plain list of items, with a profit margin setting and discounts, shipping and other charges the shop switches on | 135 | provisional | https://github.com/kamal0808/billmobi/pull/65 |
+| 208 | 2026-12-12 | Virbhan Khatwani | Idea (1%) for #118: Purchase bill as a plain list of items, with a profit margin setting and discounts, shipping and other charges the shop switches on | 135 | provisional | https://github.com/kamal0808/billmobi/pull/65 |
 | 209 | 2026-12-12 | Kamal Khatwani | Work (99%) on #118: Purchase bill as a plain list of items, with a profit margin setting and discounts, shipping and other charges the shop switches on | 13,365 | provisional | https://github.com/kamal0808/billmobi/pull/65 |
 | 210 | 2026-12-15 | Kamal Khatwani | Idea (1%) for #126: Tailor bills: enter a tailor's bill with a batch no. per piece | 90 | provisional | https://github.com/kamal0808/billmobi/pull/74 |
 | 211 | 2026-12-15 | Kamal Khatwani | Work (99%) on #126: Tailor bills: enter a tailor's bill with a batch no. per piece | 8,910 | provisional | https://github.com/kamal0808/billmobi/pull/74 |
@@ -231,7 +231,7 @@ Units: 1 Neki = 1 rupee of work at today's market price, priced from TOPC's rate
 | 223 | 2026-12-18 | Kamal Khatwani (via Claude) | Work (99%) on #121: Build UPI QR, payment check and advance on overpay in Papa's app | 10,692 | provisional | https://github.com/topc-social/billmobi-tasks/issues/121 |
 | 224 | 2026-12-18 | Kamal Khatwani | Idea (1%) for #117: Money accounts: Cash, POONAM, VIRU with balances and Move money | 60 | provisional | https://github.com/topc-social/billmobi-tasks/issues/117 |
 | 225 | 2026-12-18 | Kamal Khatwani (via Claude) | Work (99%) on #117: Money accounts: Cash, POONAM, VIRU with balances and Move money | 5,940 | provisional | https://github.com/topc-social/billmobi-tasks/issues/117 |
-| 226 | 2026-12-18 | Kamal Khatwani | Idea (1%) for #125: Buy: pay a supplier bill in any mix of cash, UPI and pay later; extra paid stays as advance | 58 | provisional | https://github.com/topc-social/billmobi-tasks/issues/125 |
+| 226 | 2026-12-18 | Virbhan Khatwani | Idea (1%) for #125: Buy: pay a supplier bill in any mix of cash, UPI and pay later; extra paid stays as advance | 58 | provisional | https://github.com/topc-social/billmobi-tasks/issues/125 |
 | 227 | 2026-12-18 | Kamal Khatwani (via Claude) | Work (99%) on #125: Buy: pay a supplier bill in any mix of cash, UPI and pay later; extra paid stays as advance | 5,742 | provisional | https://github.com/topc-social/billmobi-tasks/issues/125 |
 | 228 | 2026-12-18 | Kamal Khatwani | Idea (1%) for #110: Three bottom tabs, a side menu, and switch off what a shop doesn't use | 40 | provisional | https://github.com/topc-social/billmobi-tasks/issues/110 |
 | 229 | 2026-12-18 | Kamal Khatwani (via Claude) | Work (99%) on #110: Three bottom tabs, a side menu, and switch off what a shop doesn't use | 3,960 | provisional | https://github.com/kamal0808/billmobi/pull/58 |
@@ -243,21 +243,21 @@ Units: 1 Neki = 1 rupee of work at today's market price, priced from TOPC's rate
 | 235 | 2026-12-18 | Kamal Khatwani (via Claude) | Work (99%) on #32: Day view: sale, profit and expenses, and add an expense | 5,940 | provisional | https://github.com/topc-social/billmobi-tasks/issues/32 |
 | 236 | 2026-12-18 | Kamal Khatwani | Idea (1%) for #105: New tailoring job as a few big taps, no form | 60 | provisional | https://github.com/topc-social/billmobi-tasks/issues/105 |
 | 237 | 2026-12-18 | Kamal Khatwani (via Claude) | Work (99%) on #105: New tailoring job as a few big taps, no form | 5,940 | provisional | https://github.com/topc-social/billmobi-tasks/issues/105 |
-| 238 | 2026-12-18 | Kamal Khatwani | Idea (1%) for #90: Keep a photo visible when it is taken before the item is saved | 8 | provisional | https://github.com/topc-social/billmobi-tasks/issues/90 |
+| 238 | 2026-12-18 | Virbhan Khatwani | Idea (1%) for #90: Keep a photo visible when it is taken before the item is saved | 8 | provisional | https://github.com/topc-social/billmobi-tasks/issues/90 |
 | 239 | 2026-12-18 | Kamal Khatwani (via Claude) | Work (99%) on #90: Keep a photo visible when it is taken before the item is saved | 792 | provisional | https://github.com/topc-social/billmobi-tasks/issues/90 |
-| 240 | 2026-12-18 | Kamal Khatwani | Idea (1%) for #122: Profit on each sale bill and each item, and extra costs on a supplier bill | 90 | provisional | https://github.com/kamal0808/billmobi/pull/82 |
+| 240 | 2026-12-18 | Virbhan Khatwani | Idea (1%) for #122: Profit on each sale bill and each item, and extra costs on a supplier bill | 90 | provisional | https://github.com/kamal0808/billmobi/pull/82 |
 | 241 | 2026-12-18 | Kamal Khatwani | Work (99%) on #122: Profit on each sale bill and each item, and extra costs on a supplier bill | 8,910 | provisional | https://github.com/kamal0808/billmobi/pull/82 |
 | 242 | 2026-12-18 | Kamal Khatwani | Idea (1%) for #114: Plan what Billmobi must do to replace a shop's 6-10 apps | 108 | provisional | https://claude.ai/artifact/Y2d9nDPCVJhZ4RHo8ooxSY |
 | 243 | 2026-12-18 | Kamal Khatwani (via Claude) | Work (99%) on #114: Plan what Billmobi must do to replace a shop's 6-10 apps | 10,692 | provisional | https://claude.ai/artifact/Y2d9nDPCVJhZ4RHo8ooxSY |
-| 244 | 2026-12-18 | Kamal Khatwani | Idea (1%) for #128: Buy: cut a photo, one photo for the whole line, delete and retake, style by product | 40 | provisional | https://github.com/kamal0808/billmobi/pull/81 |
+| 244 | 2026-12-18 | Virbhan Khatwani | Idea (1%) for #128: Buy: cut a photo, one photo for the whole line, delete and retake, style by product | 40 | provisional | https://github.com/kamal0808/billmobi/pull/81 |
 | 245 | 2026-12-18 | Kamal Khatwani | Work (99%) on #128: Buy: cut a photo, one photo for the whole line, delete and retake, style by product | 3,960 | provisional | https://github.com/kamal0808/billmobi/pull/81 |
-| 246 | 2026-12-18 | Kamal Khatwani | Idea (1%) for #124: Get Papa's last 3 months of handwritten sales into Billmobi | 90 | provisional | https://github.com/kamal0808/billmobi/pull/83 |
+| 246 | 2026-12-18 | Virbhan Khatwani | Idea (1%) for #124: Get Papa's last 3 months of handwritten sales into Billmobi | 90 | provisional | https://github.com/kamal0808/billmobi/pull/83 |
 | 247 | 2026-12-18 | Kamal Khatwani | Work (99%) on #124: Get Papa's last 3 months of handwritten sales into Billmobi | 8,910 | provisional | https://github.com/kamal0808/billmobi/pull/83 |
 | 248 | 2026-12-18 | Kamal Khatwani | Idea (1%) for #135: Every save in Papa's app shows a tick card that says what saved and where | 27 | provisional | https://github.com/kamal0808/billmobi/pull/84 |
 | 249 | 2026-12-18 | Kamal Khatwani | Work (99%) on #135: Every save in Papa's app shows a tick card that says what saved and where | 2,673 | provisional | https://github.com/kamal0808/billmobi/pull/84 |
-| 250 | 2026-12-18 | Kamal Khatwani | Idea (1%) for #137: Discount on tailoring jobs and tailor bills, like Vyapar's column | 40 | provisional | https://github.com/kamal0808/billmobi/pull/88 |
+| 250 | 2026-12-18 | Virbhan Khatwani | Idea (1%) for #137: Discount on tailoring jobs and tailor bills, like Vyapar's column | 40 | provisional | https://github.com/kamal0808/billmobi/pull/88 |
 | 251 | 2026-12-18 | Kamal Khatwani | Work (99%) on #137: Discount on tailoring jobs and tailor bills, like Vyapar's column | 3,960 | provisional | https://github.com/kamal0808/billmobi/pull/88 |
-| 252 | 2026-12-19 | Kamal Khatwani | Idea (1%) for #140: Papa can save a tailor bill line that matches no open job | 8 | provisional | https://github.com/kamal0808/billmobi/pull/89 |
+| 252 | 2026-12-19 | Virbhan Khatwani | Idea (1%) for #140: Papa can save a tailor bill line that matches no open job | 8 | provisional | https://github.com/kamal0808/billmobi/pull/89 |
 | 253 | 2026-12-19 | Kamal Khatwani | Work (99%) on #140: Papa can save a tailor bill line that matches no open job | 792 | provisional | https://github.com/kamal0808/billmobi/pull/89 |
 | 254 | 2026-12-19 | Kamal Khatwani | Idea (1%) for #142: Papa can keep several UPI accounts and pick one per sale | 27 | provisional | https://github.com/kamal0808/billmobi/pull/91 |
 | 255 | 2026-12-19 | Kamal Khatwani | Work (99%) on #142: Papa can keep several UPI accounts and pick one per sale | 2,673 | provisional | https://github.com/kamal0808/billmobi/pull/91 |
@@ -265,7 +265,7 @@ Units: 1 Neki = 1 rupee of work at today's market price, priced from TOPC's rate
 | 257 | 2026-12-20 | Kamal Khatwani (via Claude) | Work (99%) on #144: Plan how Billmobi gets 4 more shops using it daily by 31 January | 3,960 | provisional | https://github.com/kamal0808/billmobi/pull/93 |
 | 258 | 2026-12-22 | Kamal Khatwani | Idea (1%) for #158: Buy: two colours on one line no longer end in "Too many sizes picked" | 8 | provisional | https://github.com/kamal0808/billmobi/pull/96 |
 | 259 | 2026-12-22 | Kamal Khatwani | Work (99%) on #158: Buy: two colours on one line no longer end in "Too many sizes picked" | 792 | provisional | https://github.com/kamal0808/billmobi/pull/96 |
-| 260 | 2026-12-22 | Kamal Khatwani | Idea (1%) for #150: Buy: a bill photo keeps the supplier's full name | 8 | provisional | https://github.com/kamal0808/billmobi/pull/96 |
+| 260 | 2026-12-22 | Virbhan Khatwani | Idea (1%) for #150: Buy: a bill photo keeps the supplier's full name | 8 | provisional | https://github.com/kamal0808/billmobi/pull/96 |
 | 261 | 2026-12-22 | Kamal Khatwani | Work (99%) on #150: Buy: a bill photo keeps the supplier's full name | 792 | provisional | https://github.com/kamal0808/billmobi/pull/96 |
 | 262 | 2026-12-22 | Kamal Khatwani | Idea (1%) for #164: Find out why the first shop retyped a saved bill to get new tags | 8 | provisional | https://github.com/topc-social/billmobi-tasks/issues/164 |
 | 263 | 2026-12-22 | Kamal Khatwani (via Claude) | Work (99%) on #164: Find out why the first shop retyped a saved bill to get new tags | 792 | provisional | https://github.com/topc-social/billmobi-tasks/issues/164 |
@@ -281,21 +281,21 @@ Units: 1 Neki = 1 rupee of work at today's market price, priced from TOPC's rate
 | 273 | 2026-12-22 | Kamal Khatwani | Work (99%) on #157: Sell finds a tailoring job when its number is scanned or typed | 792 | provisional | https://github.com/kamal0808/billmobi/pull/95 |
 | 274 | 2026-12-22 | Kamal Khatwani | Idea (1%) for #167: Approved changes go live within minutes of merging, not at 9 pm | 8 | provisional | https://github.com/kamal0808/billmobi/pull/102 |
 | 275 | 2026-12-22 | Kamal Khatwani | Work (99%) on #167: Approved changes go live within minutes of merging, not at 9 pm | 792 | provisional | https://github.com/kamal0808/billmobi/pull/102 |
-| 276 | 2026-12-22 | Kamal Khatwani | Idea (1%) for #156: Papa WhatsApp 21 Dec 17:45: sometimes we are deleting a line in a bill and we have... | 8 | provisional | https://github.com/kamal0808/billmobi/pull/98 |
+| 276 | 2026-12-22 | Virbhan Khatwani | Idea (1%) for #156: Papa WhatsApp 21 Dec 17:45: sometimes we are deleting a line in a bill and we have... | 8 | provisional | https://github.com/kamal0808/billmobi/pull/98 |
 | 277 | 2026-12-22 | Kamal Khatwani | Work (99%) on #156: Papa WhatsApp 21 Dec 17:45: sometimes we are deleting a line in a bill and we have... | 792 | provisional | https://github.com/kamal0808/billmobi/pull/98 |
 | 278 | 2026-12-22 | Kamal Khatwani | Idea (1%) for #163: Buy warns at once when this supplier's bill number is already saved | 8 | provisional | https://github.com/kamal0808/billmobi/pull/99 |
 | 279 | 2026-12-22 | Kamal Khatwani | Work (99%) on #163: Buy warns at once when this supplier's bill number is already saved | 792 | provisional | https://github.com/kamal0808/billmobi/pull/99 |
-| 280 | 2026-12-22 | Kamal Khatwani | Idea (1%) for #166: Papa WhatsApp 22 Dec 19:49: After complete bill making, we had put the amount to be... | 8 | provisional | https://github.com/kamal0808/billmobi/pull/103 |
+| 280 | 2026-12-22 | Virbhan Khatwani | Idea (1%) for #166: Papa WhatsApp 22 Dec 19:49: After complete bill making, we had put the amount to be... | 8 | provisional | https://github.com/kamal0808/billmobi/pull/103 |
 | 281 | 2026-12-22 | Kamal Khatwani | Work (99%) on #166: Papa WhatsApp 22 Dec 19:49: After complete bill making, we had put the amount to be... | 792 | provisional | https://github.com/kamal0808/billmobi/pull/103 |
 | 282 | 2026-12-22 | Kamal Khatwani | Idea (1%) for #153: Saved supplier bill: change its tags, with the supplier's own letters | 18 | provisional | https://github.com/kamal0808/billmobi/pull/100 |
 | 283 | 2026-12-22 | Kamal Khatwani | Work (99%) on #153: Saved supplier bill: change its tags, with the supplier's own letters | 1,782 | provisional | https://github.com/kamal0808/billmobi/pull/100 |
-| 284 | 2026-12-22 | Kamal Khatwani | Idea (1%) for #154: Papa WhatsApp 21 Dec 17:44: In bill number 7700 of Rajeshwari Kurthi house dated... | 18 | provisional | https://github.com/kamal0808/billmobi/pull/101 |
+| 284 | 2026-12-22 | Virbhan Khatwani | Idea (1%) for #154: Papa WhatsApp 21 Dec 17:44: In bill number 7700 of Rajeshwari Kurthi house dated... | 18 | provisional | https://github.com/kamal0808/billmobi/pull/101 |
 | 285 | 2026-12-22 | Kamal Khatwani | Work (99%) on #154: Papa WhatsApp 21 Dec 17:44: In bill number 7700 of Rajeshwari Kurthi house dated... | 1,782 | provisional | https://github.com/kamal0808/billmobi/pull/101 |
 | 286 | 2026-12-22 | Kamal Khatwani | Idea (1%) for #168: The shop phone updates only when the owner taps, and can go back | 27 | provisional | https://github.com/kamal0808/billmobi/pull/104 |
 | 287 | 2026-12-22 | Kamal Khatwani | Work (99%) on #168: The shop phone updates only when the owner taps, and can go back | 2,673 | provisional | https://github.com/kamal0808/billmobi/pull/104 |
 | 288 | 2026-12-23 | Kamal Khatwani | Idea (1%) for #170: A price he types himself is charged at the till, even above cost + 40% | 8 | provisional | https://github.com/kamal0808/billmobi/pull/105 |
 | 289 | 2026-12-23 | Kamal Khatwani | Work (99%) on #170: A price he types himself is charged at the till, even above cost + 40% | 792 | provisional | https://github.com/kamal0808/billmobi/pull/105 |
-| 290 | 2026-12-24 | Kamal Khatwani | Idea (1%) for #173: A delivered tailoring job made twice can be deleted | 12 | provisional | https://github.com/kamal0808/billmobi/pull/106 |
+| 290 | 2026-12-24 | Virbhan Khatwani | Idea (1%) for #173: A delivered tailoring job made twice can be deleted | 12 | provisional | https://github.com/kamal0808/billmobi/pull/106 |
 | 291 | 2026-12-24 | Kamal Khatwani | Work (99%) on #173: A delivered tailoring job made twice can be deleted | 1,188 | provisional | https://github.com/kamal0808/billmobi/pull/106 |
 | 292 | 2026-12-29 | Kamal Khatwani | Idea (1%) for #198: Purchases list marks a cancelled supplier bill as Cancelled | 8 | provisional | https://github.com/kamal0808/billmobi/pull/108 |
 | 293 | 2026-12-29 | Kamal Khatwani | Work (99%) on #198: Purchases list marks a cancelled supplier bill as Cancelled | 792 | provisional | https://github.com/kamal0808/billmobi/pull/108 |
