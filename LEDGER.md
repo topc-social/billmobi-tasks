@@ -297,3 +297,5 @@ Units: 1 Neki = 1 rupee of work at today's market price, priced from TOPC's rate
 | 289 | 2026-12-23 | Kamal Khatwani | Work (99%) on #170: A price he types himself is charged at the till, even above cost + 40% | 792 | provisional | https://github.com/kamal0808/billmobi/pull/105 |
 | 290 | 2026-12-24 | Kamal Khatwani | Idea (1%) for #173: A delivered tailoring job made twice can be deleted | 12 | provisional | https://github.com/kamal0808/billmobi/pull/106 |
 | 291 | 2026-12-24 | Kamal Khatwani | Work (99%) on #173: A delivered tailoring job made twice can be deleted | 1,188 | provisional | https://github.com/kamal0808/billmobi/pull/106 |
+| 292 | 2026-12-29 | Kamal Khatwani | Idea (1%) for #198: Purchases list marks a cancelled supplier bill as Cancelled | 8 | provisional | https://github.com/kamal0808/billmobi/pull/108 |
+| 293 | 2026-12-29 | Kamal Khatwani | Work (99%) on #198: Purchases list marks a cancelled supplier bill as Cancelled | 792 | provisional | https://github.com/kamal0808/billmobi/pull/108 |
