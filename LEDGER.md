@@ -309,3 +309,7 @@ Units: 1 Neki = 1 rupee of work at today's market price, priced from TOPC's rate
 | 301 | 2026-12-31 | Kamal Khatwani | Work (99%) on #218: Set Billmobi's price and how its first shop pays and earns | 792 | provisional | https://github.com/kamal0808/topc/pull/272 |
 | 302 | 2026-12-31 | Kamal Khatwani | Idea (1%) for #219: Papa's recorded Billmobi sessions, 23 Nov to 28 Dec 2026 | 26 | provisional | https://github.com/topc-social/billmobi-tasks/pull/220 |
 | 303 | 2026-12-31 | Kamal Khatwani | Work (99%) on #219: Papa's recorded Billmobi sessions, 23 Nov to 28 Dec 2026 | 2,574 | provisional | https://github.com/topc-social/billmobi-tasks/pull/220 |
+| 304 | 2026-12-31 | Kamal Khatwani | Correction to row 303: the work on #219 is Papa's own recorded sessions | -2,574 | provisional | https://github.com/topc-social/billmobi-tasks/issues/219 |
+| 305 | 2026-12-31 | Virbhan Khatwani | Work (99%) on #219: Papa's recorded Billmobi sessions, 23 Nov to 28 Dec 2026 | 2,574 | provisional | https://github.com/topc-social/billmobi-tasks/issues/219 |
+| 306 | 2026-12-31 | Kamal Khatwani | Correction to row 296: #199 came from the shopkeeper's own reports | -38 | provisional | https://github.com/topc-social/billmobi-tasks/issues/199 |
+| 307 | 2026-12-31 | Virbhan Khatwani | Idea (1%) for #199: Old stock and stickers work the way the shopkeeper needs | 38 | provisional | https://github.com/topc-social/billmobi-tasks/issues/199 |
