@@ -305,3 +305,5 @@ Units: 1 Neki = 1 rupee of work at today's market price, priced from TOPC's rate
 | 297 | 2026-12-30 | Kamal Khatwani | Work (99%) on #199: Old stock and stickers work the way the shopkeeper needs | 3,762 | provisional | https://github.com/kamal0808/billmobi/pull/109 |
 | 298 | 2026-12-31 | Kamal Khatwani | Idea (1%) for #216: One plan for the whole of Billmobi: every feature, every kind of shop | 90 | provisional | https://github.com/topc-social/billmobi-tasks/issues/216 |
 | 299 | 2026-12-31 | Kamal Khatwani (via Claude) | Work (99%) on #216: One plan for the whole of Billmobi: every feature, every kind of shop | 8,910 | provisional | https://github.com/topc-social/billmobi-tasks/issues/216 |
+| 300 | 2026-12-31 | Kamal Khatwani | Idea (1%) for #218: Set Billmobi's price and how its first shop pays and earns | 8 | provisional | https://github.com/kamal0808/topc/pull/272 |
+| 301 | 2026-12-31 | Kamal Khatwani | Work (99%) on #218: Set Billmobi's price and how its first shop pays and earns | 792 | provisional | https://github.com/kamal0808/topc/pull/272 |
