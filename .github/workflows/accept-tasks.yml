@@ -69,7 +69,7 @@ jobs:
 
             // The shop owner's asks reach this board through his WhatsApp group or through Kamal, never from his own login.
             const fromPapa = /^Idea:\s*Papa\b|Made by the Papa watch/m.test(issue.body || '');
-            const ideaName = ideaLine[2] || (!ideaLine[1] && fromPapa ? 'Virbhan Khatwani' : await nameOf(ideaLine[1] || KAMAL, false)), workName = await nameOf(worker, true);
+            const ideaName = ideaLine[2] || (!ideaLine[1] && fromPapa ? 'Virbhan Khatwani' : await nameOf(ideaLine[1] || KAMAL, false)), workName = /\bWork: Papa\b/.test(issue.body || '') ? 'Virbhan Khatwani' : await nameOf(worker, true);
             const date = new Date().toLocaleDateString('en-CA', { timeZone: 'Asia/Kolkata' });
             const fmt = (n) => n.toLocaleString('en-IN');
             const title = issue.title.replace(/\|/g, '/');
