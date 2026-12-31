@@ -323,3 +323,5 @@ Units: 1 Neki = 1 rupee of work at today's market price, priced from TOPC's rate
 | 315 | 2026-12-31 | Kamal Khatwani (via Claude) | Work (99%) on #92: Mock several colours on one purchase bill line | 3,960 | provisional | https://github.com/topc-social/billmobi-tasks/issues/92 |
 | 316 | 2026-12-31 | Kamal Khatwani | Idea (1%) for #106: Map a tailoring job from walk-in to paid, and spec the module | 60 | provisional | https://github.com/topc-social/billmobi-tasks/issues/106 |
 | 317 | 2026-12-31 | Kamal Khatwani (via Claude) | Work (99%) on #106: Map a tailoring job from walk-in to paid, and spec the module | 5,940 | provisional | https://github.com/topc-social/billmobi-tasks/issues/106 |
+| 318 | 2026-12-31 | Virbhan Khatwani | Idea (1%) for #119: Papa checks UPI payments: shop QR, payment check, advance on overpay | 78 | provisional | https://github.com/topc-social/billmobi-tasks/issues/119 |
+| 319 | 2026-12-31 | Kamal Khatwani (via Claude) | Work (99%) on #119: Papa checks UPI payments: shop QR, payment check, advance on overpay | 7,722 | provisional | https://github.com/topc-social/billmobi-tasks/issues/119 |
