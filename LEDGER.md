@@ -329,3 +329,5 @@ Units: 1 Neki = 1 rupee of work at today's market price, priced from TOPC's rate
 | 321 | 2026-12-31 | Kamal Khatwani (via Claude) | Work (99%) on #133: Plan how Papa's app keeps working when the Mac mini is down | 2,673 | provisional | https://github.com/topc-social/billmobi-tasks/issues/133 |
 | 322 | 2026-12-31 | Kamal Khatwani | Idea (1%) for #141: Making a bill plays a short cash-register ka-ching | 8 | provisional | https://github.com/topc-social/billmobi-tasks/issues/141 |
 | 323 | 2026-12-31 | Kamal Khatwani (via Claude) | Work (99%) on #141: Making a bill plays a short cash-register ka-ching | 792 | provisional | https://github.com/kamal0808/billmobi/pull/90 |
+| 324 | 2026-12-31 | Kamal Khatwani | Idea (1%) for #161: Every Billmobi issue shows its status, kept up to date by every chat | 4 | provisional | https://github.com/topc-social/billmobi-tasks/issues/161 |
+| 325 | 2026-12-31 | Kamal Khatwani (via Claude) | Work (99%) on #161: Every Billmobi issue shows its status, kept up to date by every chat | 346 | provisional | https://github.com/topc-social/billmobi-tasks/issues/161 |
